@@ -1,0 +1,1 @@
+We are full time engineering students with a focus on technology working together to complete Team-Based Applied Learning & Team Integrated Applied Projects for this course, as well as assist one another in the rest of our courses. We do this to get a good grade, meet more friends, and improve working in a team setting for our futures and our school.
