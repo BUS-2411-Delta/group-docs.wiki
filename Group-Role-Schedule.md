@@ -1,4 +1,4 @@
-| Week | Team Meeting Initiator | Point of Contact | Poster/Keeper | Timekeeper | Project Coordinator | Editor | Recorder | Facilitator |
+| Week | [[Team Meeting Initiator]] | Point of Contact | Poster/Keeper | Timekeeper | Project Coordinator | Editor | Recorder | Facilitator |
 | - | - | - | - | - | - | - | - | - |
 | 3 | Billy | Matthew | Connor | Bryce | Bryce | Alex | Fabian | Matthew |
 | 4 | Billy | Matthew | Connor | Billy | Bryce | Alex | Bryce | Fabian |
