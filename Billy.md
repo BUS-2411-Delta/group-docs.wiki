@@ -1,12 +1,12 @@
 # Basic Info
-Junior Software Engineer
+Junior Software Engineering Student
 # SMART Goal
 Time Blocking and Time Tracking
 # Group Roles
-[[Team Meeting Initiator]]: Entire Term
-[[Recorder]]: Weeks 5, 11, 14
-[[Facilitator]]: Weeks 6, 10
-[[Timekeeper]] (Filling in For Fabian): Weeks 4, 9, 14
+[[Team Meeting Initiator]]: Entire Term <br>
+[[Recorder]]: Weeks 5, 11, 14 <br>
+[[Facilitator]]: Weeks 6, 10 <br>
+[[Timekeeper]] (Filling in For Fabian): Weeks 4, 9, 14 <br>
 # Ethical Reasoning Responses
 | World View Slant | Overall Score from ER Inventory | Agree Strongly Item # and Description | Neutral Item # and Description | Top 2 Terminal & Instrumental Values |
 | - | - | - | - | - |
