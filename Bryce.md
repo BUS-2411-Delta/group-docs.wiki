@@ -1,5 +1,5 @@
 # Basic Info
-Sophomore CS Student
+Sophomore BLANK Student
 # SMART Goal
 Time Blocking and Time Tracking
 # Group Roles
