@@ -8,8 +8,8 @@ Every weekend, I will schedule blocks of work time for each day of the upcoming 
 [[Facilitator]]: Weeks 5, 15 <br>
 [[Timekeeper]] (Filling in For Fabian): Weeks 3, 15 <br>
 # Ethical Reasoning Responses
-| World View Slant | Overall Score from ER Inventory | Agree Strongly Item # and Description | Neutral Item # and Description | Top 2 Terminal & Instrumental Values |
-| - | - | - | - | - |
+ World View Slant | Overall Score from ER Inventory | Agree Strongly Item # and Description| Disagree Strongly Item # and Description | Neutral Item # and Description | Top 2 Terminal & Instrumental Values |
+| - | - | - | - | - | - |
 | Consequences | 52 | 21. park in another company parking lot for wifi | 17. tell the truth all the time on the job | 20. not accepting credit for coworker’s ideas | Helpfulness & Logic, True Friendship & Happiness
 # Sparks & Manifests
 | Setting | MAD Spark | Manifest | GLAD Spark | Manifest | SAD Spark | Manifest | FEAR Spark | Manifest |
