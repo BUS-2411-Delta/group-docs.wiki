@@ -6,7 +6,7 @@ the action is right, just because you have a good intention does not mean action
 2. Identify similarities and differences in responses to [[Ethical Reasoning Inventory]] <br>
   a. Identify similarities and differences in agree strongly
     - Similar thing we share was #20 which we all agree that stealing credit for someone
-else work is wrong
+else work is wrong <br>
   b. Identify similarities and differences in disagree strongly
     - #21 We all shared how we didn’t think its that bad of a thing to be using another
 company Wi-Fi because it free especially if the parking lot isn’t busy.
