@@ -7,7 +7,7 @@ the action is right, just because you have a good intention does not mean action
   a. Identify similarities and differences in agree strongly
     - Similar thing we share was #20 which we all agree that stealing credit for someone
 else work is wrong <br>
-  b. Identify similarities and differences in disagree strongly
+b. Identify similarities and differences in disagree strongly
     - #21 We all shared how we didn’t think its that bad of a thing to be using another
 company Wi-Fi because it free especially if the parking lot isn’t busy.
     - #12 We all think it is okay to take a mental-health even though your physical health
