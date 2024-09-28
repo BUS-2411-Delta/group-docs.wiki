@@ -1,7 +1,7 @@
 # Basic Info
 Sophomore BLANK Student
 # SMART Goal
-Time Blocking and Time Tracking
+Every weekend, I will schedule blocks of work time for each day of the upcoming week based on the amount of time it has taken me to complete similar tasks in the past.
 # Group Roles
 [[Project Coordinator]]: Entire Term <br>
 [[Recorder]]: Weeks 4, 13 <br>
