@@ -17,7 +17,7 @@ Time Blocking and Time Tracking
 | In General | People that ignore other people’s views/arguments | Frustration, lack of further communication | People trying their best to help others | Trust & appreciation | When someone takes credit for someone else’s work | Feeling hurt, losing trust | Deadline suddenly moving up | Panic and anxiety |
 | Teamwork | People not showing up to meetings | Call them out for not coming | Sticking to a clear goal for a project | Motivation, trust that things will work to plan | Being forced to talk | Immeasurable disappointment | Being forced to talk in front of a large team | Panic and anxiety |
 # MBTI
-INTJ
+ISFP
 ## Extroversion vs Introversion
 | 100% Extroversion | 80% E | 60% E | 40% E | 20% E | 20% I | 40% I | 60% I | 80% I | 100% Introversion |
 | - | - | - | - | - | - | - | - | - | - |
