@@ -9,7 +9,7 @@ To achieve a 3.0 GPA this semester, maintaining a stable academic record.
 # Ethical Reasoning Responses
  World View Slant | Overall Score from ER Inventory | Agree Strongly Item # and Description| Disagree Strongly Item # and Description | Neutral Item # and Description | Top 2 Terminal & Instrumental Values |
 | - | - | - | - | - | - |
-| Consequences | 67 | 18. Software should never be copied | 11. It is acceptable to read the messages and emails of others | 3. Employees should tattle on people for wrongdoing. | Honesty & Logic and Happiness & Social Recognition
+| Consequences | 67 | 18. Software should never be copied | 11. It is acceptable to read the messages and emails of others | 3. Employees should tattle on people for wrongdoing. | Honesty & Logic and Happiness & Social Recognition |
 # Sparks & Manifests
 | Setting | MAD Spark | Manifest | GLAD Spark | Manifest | SAD Spark | Manifest | FEAR Spark | Manifest |
 | - | - | - | - | - | - | - | - | - |
