@@ -1,4 +1,4 @@
-Fixed Role Assigned to Billy
+Fixed Role Assigned to [[Billy]]
 
 - Sets up team forms, as assigned, for TBAL pre-work 
 - Person designated to set up all team meetings, as needed 
