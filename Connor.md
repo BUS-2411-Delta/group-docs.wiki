@@ -10,7 +10,7 @@ Get all my work for classes at least 24 hours before it is due
 # Ethical Reasoning Responses
 | World View Slant | Overall Score from ER Inventory | Agree Strongly Item # and Description| Disagree Strongly Item # and Description | Neutral Item # and Description | Top 2 Terminal & Instrumental Values |
 | - | - | - | - | - | - |
-| Duty | 74 | N/A | 11,12 Texting instead of email and not taking sick days | 21 park in another company parking lot for wifi | Logic & Politeness and Freedom & Wisdom
+| Duty | 74 | N/A | 11,12 Texting instead of email and not taking sick days | 21 park in another company parking lot for wifi | Logic & Politeness and Freedom & Wisdom |
 # Sparks & Manifests
 | Setting | MAD Spark | Manifest | GLAD Spark | Manifest | SAD Spark | Manifest | FEAR Spark | Manifest |
 | - | - | - | - | - | - | - | - | - |
