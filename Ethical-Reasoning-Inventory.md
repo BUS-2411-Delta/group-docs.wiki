@@ -5,3 +5,4 @@
 | [[Bryce]] | Consequences | 52 | 21. park in another company parking lot for wifi | 17. tell the truth all the time on the job | 20. not accepting credit for coworker’s ideas | Helpfulness & Logic, True Friendship & Happiness |
 | [[Alex]] | Consequences | 67 | 18. Software should never be copied | 11. It is acceptable to read the messages and emails of others | 3. Employees should tattle on people for wrongdoing. | Honesty & Logic and Happiness & Social Recognition |
 | [[Billy]] | Consequences | 69 | 4 & 20: Estimating Expenses & Not Stealing Credit | 6, 8, 11, 12, 15: Owner Vacation, Flirting, Reading Coworker DMs, Not Taking Sick Days, Ignoring Ethics | 2, 3, 10, 16: Fudging Expenses, Tattling, Office Supplies, Hiring | Freedom & Happiness and Responsibility & Independence |
+| [[Connor]] | Duty | 74 | N/A | 11,12 Texting instead of email and not taking sick days | 21 park in another company parking lot for wifi | Logic & Politeness and Freedom & Wisdom |
