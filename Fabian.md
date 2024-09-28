@@ -20,7 +20,7 @@ ISTJ
 ## Extroversion vs Introversion
 | 100% Extroversion | 80% E | 60% E | 40% E | 20% E | 20% I | 40% I | 60% I | 80% I | 100% Introversion |
 | - | - | - | - | - | - | - | - | - | - |
-| | | | | | X |  | | | |
+| | | | | | X | | | | |
 ## Sensing vs Intuition
 | 100% Sensing | 80% S | 60% S | 40% S | 20% S | 20% N | 40% N | 60% N | 80% N | 100% Intuition |
 | - | - | - | - | - | - | - | - | - | - |
