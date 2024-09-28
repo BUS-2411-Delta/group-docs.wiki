@@ -9,10 +9,7 @@ My productivity SMART goal was to create a healthy sleep schedule.
 # Ethical Reasoning Responses
 | World View Slant | Overall Score from ER Inventory | Agree Strongly Item # and Description | Neutral Item # and Description | Top 2 Terminal & Instrumental Values |
 | - | - | - | - | - |
-| Duty | 61 | 4. Estimating Expenses as Necessary | 12. Not Taking Sick Days | 3. Informing on coworkers | Honesty & Logic
-and Wisdom &
-A Sense of
-Accomplishment | 
+| Duty | 61 | 4. Estimating Expenses as Necessary | 12. Not Taking Sick Days | 3. Informing on coworkers | Honesty & Logic and Wisdom & A Sense of Accomplishment | 
 # Sparks & Manifests
 | Setting | MAD Spark | Manifest | GLAD Spark | Manifest | SAD Spark | Manifest | FEAR Spark | Manifest |
 | - | - | - | - | - | - | - | - | - |
