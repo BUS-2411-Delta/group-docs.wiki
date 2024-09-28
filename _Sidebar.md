@@ -17,7 +17,7 @@
 ## TBAL - Team Development
 - [[Group Role Schedule]]
 - [[Team Norms]]
-- [[Mission Statement]]
+- [[Team Mission Statement]]
 ## TBAL - Ethical Reasoning
 - [[Ethical Reasoning Inventory]]
 - [[Ethical Reasoning Discussion]]
