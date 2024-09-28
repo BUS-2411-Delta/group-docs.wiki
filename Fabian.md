@@ -9,7 +9,7 @@ Attain a 3.25 GPA by staying on top of assignments and doing well on exams
 # Ethical Reasoning Responses
 | World View Slant | Overall Score from ER Inventory | Agree Strongly Item # and Description| Disagree Strongly Item # and Description | Neutral Item # and Description | Top 2 Terminal & Instrumental Values |
 | - | - | - | - | - | - |
-| Duty | 72 | 20: I would never accept credits for a coworker ideas | 11. It is acceptable to read messages of coworkers even when not invited to do so | 15. To be successful in business, a person usually has to ignore ethics | Honesty, Responsibility & Happiness, A Comfortable Life
+| Duty | 72 | 20: I would never accept credits for a coworker ideas | 11. It is acceptable to read messages of coworkers even when not invited to do so | 15. To be successful in business, a person usually has to ignore ethics | Honesty, Responsibility & Happiness, A Comfortable Life |
 # Sparks & Manifests
 | Setting | MAD Spark | Manifest | GLAD Spark | Manifest | SAD Spark | Manifest | FEAR Spark | Manifest |
 | - | - | - | - | - | - | - | - | - |
