@@ -1,0 +1,17 @@
+# Basic Info
+Junior Software Engineer
+# SMART Goal
+Time Blocking and Time Tracking
+# Group Roles
+[[Team Meeting Initiator]]: Entire Term
+[[Recorder]]: Weeks 5, 11, 14
+[[Facilitator]]: Weeks 6, 10
+[[Timekeeper]] (Filling in For Fabian): Weeks 4, 9, 14
+# Ethical Reasoning Responses
+| World View Slant | Overall Score from ER Inventory | Agree Strongly Item # and Description | Neutral Item # and Description | Top 2 Terminal & Instrumental Values |
+| - | - | - | - | - |
+|Consequences | 69 | 4 & 20: Estimating Expenses & Not Stealing Credit | 6, 8, 11, 12, 15: Owner Vacation, Flirting, Reading Coworker DMs, Not Taking Sick Days, Ignoring Ethics | 2, 3, 10, 16: Fudging Expenses, Tattling, Office Supplies, Hiring | Freedom & Happiness and Responsibility & Independence
+# Sparks & Manifests
+| Setting | MAD Spark | Manifest | GLAD Spark | Manifest | SAD Spark | Manifest | FEAR Spark | Manifest |
+| - | - | - | - | - | - | - | - | - |
+| In General | People not being direct about issues or conflict | Confronting them and either resolving the issue or saying goodbye to them | Getting lost in some activity, be it cooking, reading, or playing a game | Cheerful and able to weather more shortcomings for a period after | Seeing people I care about get mistreated | I try to be sympathetic towards them and remove them from the situation | Public speaking to a crowd larger than say a classroom | Tripping over words, using several filler words, and feeling trapped |
