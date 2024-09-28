@@ -13,6 +13,8 @@
 - [[Editor]]
 - [[Project Coordinator]]
 - [[Reminder]]
+- [[Recorder]]
+- [[Facilitator]]
 # Assignments
 ## TBAL - Team Development
 - [[Group Role Schedule]]
