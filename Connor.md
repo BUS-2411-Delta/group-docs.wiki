@@ -4,6 +4,7 @@ Sophomore Software Engineering Student
 Get all my work for classes at least 24 hours before it is due
 # Group Roles
 [[Poster/Keeper]]: Entire Term <br>
+[[Reminder]]: Entire Term <br>
 [[Recorder]]: Weeks 8, 10 <br>
 [[Facilitator]]: Weeks 7, 12 <br>
 # Ethical Reasoning Responses
