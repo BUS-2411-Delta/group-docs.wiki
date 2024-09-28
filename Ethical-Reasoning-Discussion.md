@@ -3,7 +3,7 @@ ground your work
   - We split 50-50, the duty people said want to think people do good things because it’s the right
 thing to do rather than getting punished. Consequence people said, motivation doesn’t matter if
 the action is right, just because you have a good intention does not mean action is good.
-2. Identify similarities and differences in responses to [[Ethical Reasoning Inventory]]
+2. Identify similarities and differences in responses to [[Ethical Reasoning Inventory]] <br>
   a. Identify similarities and differences in agree strongly
     - Similar thing we share was #20 which we all agree that stealing credit for someone
 else work is wrong
