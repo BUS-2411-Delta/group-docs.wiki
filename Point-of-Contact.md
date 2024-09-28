@@ -1,4 +1,4 @@
-Fixed Role Assigned to Matthew
+Fixed Role Assigned to [[Matthew]]
 
 - Person designated to contact professor, and relay info from prof to team, as needed, on behalf of the team 
 - Maintains a running log of attendance and completion of prework
