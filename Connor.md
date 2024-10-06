@@ -1,5 +1,5 @@
 # Basic Info
-Sophomore Software Engineering Student
+Sophomore Computer Engineering Student
 # SMART Goal
 Get all my work for classes at least 24 hours before it is due
 # Group Roles
